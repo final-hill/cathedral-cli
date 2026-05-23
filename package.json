@@ -1,0 +1,34 @@
+{
+    "name": "@cathedral/cli",
+    "version": "0.1.0",
+    "description": "Cathedral CLI — analyze pull requests and code against your Cathedral requirements knowledge base",
+    "type": "module",
+    "bin": {
+        "cathedral": "./dist/bin/cathedral.js"
+    },
+    "exports": {
+        ".": "./dist/index.js"
+    },
+    "files": [
+        "dist"
+    ],
+    "publishConfig": {
+        "access": "public"
+    },
+    "engines": {
+        "node": ">=24.8.0"
+    },
+    "scripts": {
+        "build": "tsup",
+        "typecheck": "tsc --noEmit",
+        "dev": "node --experimental-strip-types bin/cathedral.ts"
+    },
+    "dependencies": {
+        "commander": "^13.0.0"
+    },
+    "devDependencies": {
+        "@types/node": "^22.0.0",
+        "tsup": "^8.0.0",
+        "typescript": "^6.0.3"
+    }
+}
